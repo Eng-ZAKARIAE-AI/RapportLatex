@@ -1,0 +1,78 @@
+\chapter{Conception du système}
+
+\section{Architecture générale du système}
+
+Le système de surveillance intelligente des équipements aéroportuaires repose sur une architecture distribuée et modulaire.  
+L’objectif est de garantir la robustesse, l’évolutivité et la résilience face aux différentes charges et types de données.  
+
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.9\textwidth]{img/chap3/architectureGenerale.png}
+    \caption{Architecture générale du système de surveillance intelligente}
+    \label{fig:architecture_generale}
+\end{figure}
+
+Comme le montre la Figure \ref{fig:architecture_generale}, l’architecture est organisée autour de quatre couches principales :  
+\begin{itemize}
+    \item \textbf{Collecte des données} : logs machines, Systèmes externes.  
+    \item \textbf{Traitement et analyse} : pipeline IA avec modules de prétraitement, détection d’anomalies et prédiction de pannes.  
+    \item \textbf{Communication et alertes} : envoi en temps réel via API WhatsApp, email et dashboard.  
+    \item \textbf{Visualisation et supervision} : interface centralisée pour le monitoring des équipements.  
+\end{itemize}
+
+\section{Sources de données }
+
+La fiabilité du système repose sur la diversité et la qualité des données collectées.  
+Les principales sources sont :  
+\begin{itemize}
+    \item \textbf{Logs systèmes et équipements} : historiques des erreurs, événements et activités.  
+    \item \textbf{Systèmes externes} : API aéroportuaires et bases de données tierces.  
+\end{itemize}
+
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.75\textwidth]{img/chap3/sourcesDonnees.png}
+    \caption{Sources de données utilisées pour la surveillance intelligente}
+    \label{fig:sources_donnees}
+\end{figure}
+
+\section{Pipeline IA prétraitement, modèles d'analyse, détection d'anomalies}
+
+Le cœur du système repose sur le pipeline IA qui assure la transformation des données en informations exploitables.  
+
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.85\textwidth]{img/chap3/pipelineIA.png}
+    \caption{Pipeline IA : du prétraitement à la détection d’anomalies}
+    \label{fig:pipeline_ia_conception}
+\end{figure}
+
+Les étapes principales sont :  
+\begin{enumerate}
+    \item \textbf{Prétraitement des données} : nettoyage, normalisation, détection des valeurs aberrantes.  
+    \item \textbf{Analyse} : extraction de caractéristiques, apprentissage supervisé et non supervisé.  
+    \item \textbf{Détection d’anomalies} : identification précoce de comportements anormaux.  
+    \item \textbf{Prédiction} : estimation des probabilités de panne future.  
+\end{enumerate}
+
+\section{Système d'alertes}
+
+Pour garantir la réactivité, le système intègre un module d’alertes basé sur l’API WhatsApp Business.  
+Celui-ci permet l’envoi automatique et sécurisé de notifications aux équipes techniques en temps réel.  
+
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.85\textwidth]{img/chap3/systemeAlertes.png}
+    \caption{Système d’alertes en temps réel via WhatsApp Business API}
+    \label{fig:systeme_alertes}
+\end{figure}
+
+Les alertes sont générées selon le scénario suivant :  
+\begin{itemize}
+    \item Détection d’anomalie par le pipeline IA,  
+    \item Génération d’une alerte avec informations détaillées (type d’équipement, nature de l’anomalie, urgence),  
+    \item Transmission en temps réel via WhatsApp Business API, emails ou affichage sur le dashboard,  
+    \item Suivi de l’intervention technique et validation de la résolution.  
+\end{itemize}
+
+Ce mécanisme permet de réduire significativement le temps de réaction et de limiter les perturbations dans les opérations aéroportuaires.

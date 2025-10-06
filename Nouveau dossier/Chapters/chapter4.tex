@@ -1,0 +1,136 @@
+\chapter{Réalisation et Développement}
+
+\section{Outils utilisés}
+
+Le développement du système de surveillance intelligente AeroGuard a mobilisé un ensemble d’outils et technologies modernes couvrant l’ensemble du cycle de conception, d’entraînement des modèles IA, de déploiement et d’intégration des alertes.  
+
+% --- Python ---
+\subsection{Python}
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.15\textwidth]{img/chap4/python.png}
+    \caption{Logo de Python}
+    \label{fig:python}
+\end{figure}
+Python a été utilisé pour le traitement des données et l’implémentation des modèles d’apprentissage automatique, grâce à ses bibliothèques scientifiques et IA puissantes.
+
+% --- TensorFlow et PyTorch ---
+\subsection{TensorFlow et PyTorch}
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.15\textwidth]{img/chap4/tensorflow.png}
+    \includegraphics[width=0.15\textwidth]{img/chap4/pytorch.png}
+    \caption{Logos de TensorFlow et PyTorch}
+    \label{fig:ia_frameworks}
+\end{figure}
+Ces frameworks ont permis la construction, l’entraînement et l’évaluation des modèles de détection d’anomalies dans les logs des équipements aéroportuaires.
+
+% --- Node.js ---
+\subsection{Node.js}
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.15\textwidth]{img/chap4/nodejs.png}
+    \caption{Logo de Node.js}
+    \label{fig:nodejs}
+\end{figure}
+Node.js a été utilisé pour le backend et l’intégration avec les services tiers, notamment l’API WhatsApp Business pour l’envoi automatique des alertes.
+
+% --- PostgreSQL ---
+\subsection{PostgreSQL}
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.15\textwidth]{img/chap4/postgresql.png}
+    \caption{Logo de PostgreSQL}
+    \label{fig:postgresql}
+\end{figure}
+PostgreSQL a servi de base relationnelle pour stocker les informations structurées des équipements, alertes et historiques de maintenance.
+
+% --- MongoDB ---
+\subsection{MongoDB}
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.15\textwidth]{img/chap4/mongodb.png}
+    \caption{Logo de MongoDB}
+    \label{fig:mongodb}
+\end{figure}
+MongoDB a été utilisé pour le stockage des logs non structurés, conservant ainsi les données volumineuses brutes des équipements.
+
+% --- Docker ---
+\subsection{Docker}
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.15\textwidth]{img/chap4/docker.png}
+    \caption{Logo de Docker}
+    \label{fig:docker}
+\end{figure}
+Docker a permis la containerisation des services, assurant portabilité et isolation des composants de l’application.
+
+% --- GitHub Actions ---
+\subsection{GitHub Actions}
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.15\textwidth]{img/chap4/github_actions.png}
+    \caption{Logo de GitHub Actions}
+    \label{fig:github_actions}
+\end{figure}
+GitHub Actions a été utilisé pour l’intégration continue et le déploiement automatique, garantissant un cycle de développement rapide et fiable.
+
+\section{Développement des modules d’intelligence artificielle}
+
+Le cœur du projet repose sur le développement de modèles capables de détecter automatiquement les anomalies dans les logs machines des équipements aéroportuaires.  
+
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.8\textwidth]{img/chap4/moduleIA.png}
+    \caption{Pipeline de développement et d’entraînement des modules d’intelligence artificielle}
+    \label{fig:moduleIA}
+\end{figure}
+
+\subsection{Prétraitement des données}
+Les logs machines ont été nettoyés et normalisés pour en extraire les caractéristiques pertinentes, permettant une meilleure qualité d’entraînement pour les modèles.
+
+\subsection{Modèle IA}
+Un autoencodeur non supervisé a été mis en place afin de détecter les comportements inhabituels ou anomalies. L’entraînement a été réalisé sur un jeu de données simulé, avec une répartition entre apprentissage et validation.
+
+\subsection{Évaluation}
+La performance du modèle a été mesurée avec des indicateurs tels que précision, rappel et F1-score, assurant une détection fiable des incidents.
+
+\section{Intégration des alertes WhatsApp}
+
+Après la détection d’une anomalie, le système déclenche automatiquement une alerte envoyée via l’API WhatsApp Business.  
+
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.8\textwidth]{img/chap4/whatsappAlerts.png}
+    \caption{Flux d’intégration des alertes WhatsApp au sein du système}
+    \label{fig:whatsappAlerts}
+\end{figure}
+
+Le message envoyé contient les informations suivantes :
+\begin{itemize}
+    \item Équipement concerné
+    \item Nature de l’anomalie
+    \item Heure exacte de l’incident
+\end{itemize}
+
+L’alerte est transmise instantanément aux groupes techniques responsables, garantissant une intervention rapide et efficace.
+
+\section{Interfaces de supervision et de monitoring en temps réel}
+
+Une interface web a été développée pour permettre la visualisation en temps réel de l’état des équipements, des alertes générées et de l’historique des anomalies.  
+
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.8\textwidth]{img/chap4/dashboard.png}
+    \caption{Interface de supervision et de monitoring en temps réel}
+    \label{fig:dashboard}
+\end{figure}
+
+\subsection{Tableau de bord principal}
+Affiche les indicateurs essentiels : taux de disponibilité, nombre d’anomalies détectées, temps moyen de réaction.  
+
+\subsection{Flux temps réel}
+Grâce à WebSocket, les changements sont visibles immédiatement, offrant une réactivité optimale pour les techniciens.
+
+\subsection{Historique des alertes}
+Une section dédiée conserve l’historique complet des alertes et incidents, permettant d’analyser les problèmes passés et d’optimiser la maintenance prédictive.

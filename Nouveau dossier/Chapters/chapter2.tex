@@ -1,0 +1,55 @@
+\chapter{État de l'art}
+
+\section{Systèmes classiques de surveillance et leurs limites}
+
+Les systèmes classiques de surveillance des équipements reposent généralement sur des inspections humaines régulières et des programmes de maintenance préventive. Ces méthodes présentent plusieurs limites : lenteur, erreurs humaines, réactivité faible face aux pannes imprévues et manque d’optimisation des interventions.  
+
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.8\textwidth]{img/chap2/CvsModern.png}
+    \caption{Comparatif entre systèmes classiques et systèmes modernes avec IA}
+    \label{fig:systemes_classiques_ia}
+\end{figure}
+
+Comme le montre la Figure \ref{fig:systemes_classiques_ia}, l’intégration de l’IA permet de moderniser la supervision et d’améliorer la réactivité face aux anomalies.
+
+\section{Apports de l'IA dans la maintenance prédictive}
+
+L’intelligence artificielle permet de transformer les données collectées par les capteurs et les systèmes IoT en informations exploitables pour la maintenance prédictive.  
+
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.8\textwidth]{img/chap2/piplineAI.png}
+    \caption{Pipeline IA pour la maintenance prédictive des équipements}
+    \label{fig:pipeline_ia}
+\end{figure}
+
+Le pipeline IA (Figure \ref{fig:pipeline_ia}) comprend :  
+\begin{itemize}
+    \item La collecte des données : capteurs, logs machines, images de caméras,
+    \item Le prétraitement et nettoyage des données,
+    \item L’analyse par modèles IA pour la détection d’anomalies et la prédiction des pannes,
+    \item La génération de recommandations et alertes automatiques pour les équipes techniques.
+\end{itemize}
+
+\section{Communication temps réel WhatsApp API, IoT,...}
+
+La communication instantanée des alertes est cruciale pour réduire le temps de réaction et améliorer la maintenance. Les systèmes modernes utilisent des APIs et des plateformes de messagerie comme WhatsApp pour notifier les techniciens en temps réel.  
+
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.8\textwidth]{img/chap2/fluxDeComunication.png}
+    \caption{Flux de communication temps réel pour l’envoi d’alertes}
+    \label{fig:communication_reelle}
+\end{figure}
+
+Comme illustré dans la Figure \ref{fig:communication_reelle}, le flux de communication se fait ainsi :  
+\begin{enumerate}
+    \item Les capteurs et équipements collectent les données en continu,
+    \item Les données sont analysées par le serveur IA pour détecter anomalies et prédire les pannes,
+    \item Les alertes sont envoyées automatiquement via WhatsApp, dashboards ou emails aux équipes concernées,
+    \item Les techniciens peuvent intervenir rapidement pour corriger ou prévenir les problèmes.
+\end{enumerate}
+
+L’intégration de l’IA avec la communication temps réel permet donc une maintenance prédictive efficace, réduisant les risques et optimisant la disponibilité des équipements.
+

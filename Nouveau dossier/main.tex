@@ -1,0 +1,58 @@
+\documentclass{rapportENSIAS}
+\usepackage{lipsum}
+\usepackage{minted}
+\definecolor{bg}{rgb}{0.95,0.95,0.95} % Adjust the RGB values as needed
+
+\usepackage{titlesec} % For customizing chapter and section titles
+\usepackage{tocloft} % For customizing the table of contents
+\usepackage{hyperref} % For adding hyperlinks
+
+
+\title{Rapport ENSIAS - Template} %Titre du fichier
+
+\begin{document}
+
+%----------- Informations du rapport ---------
+
+\titre{Système de surveillance intelligente des équipements aéroportuaires avec analyse IA et alertes WhatsApp automatiques.} %Titre du fichier .pdf
+%\UE{UE PRO} %Nom de la UE
+\sujet{Projet de Fin d'Année} %Nom du sujet
+
+\enseignant{ \textsc{}} %Nom de l'enseignant
+
+\eleves{M.Zakriae El Haddouchi} %Nom des élèves
+
+\jury{ Ph.D Youssef MELLAH\\}
+
+%----------- Initialisation -------------------
+        
+\fairemarges %Afficher les marges
+\fairepagedegarde % Créer la page de garde
+
+%--------------les premiers pages--------------
+\include{Chapters/remerciement} % modifier dans le fichier 
+
+\addcontentsline{toc}{chapter}{Résumé}
+\include{Chapters/Résumé}
+
+%ecrire ici abstract
+\addcontentsline{toc}{chapter}{abstract}
+\include{Chapters/abstract}
+
+\include{Chapters/abrev}
+
+\include{Chapters/Listfiguers}
+
+
+%ecrire ici
+
+\newpage
+\addcontentsline{toc}{chapter}{Introduction}
+\include{Chapters/Introduction}
+
+% intro
+%------------
+\newpage
+\include{Chapters/tableM}
+
+\end{document}

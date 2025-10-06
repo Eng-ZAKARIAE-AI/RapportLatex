@@ -1,0 +1,82 @@
+\chapter{Résultats et tests}
+
+\section{Cas de test simulés}
+
+Pour valider le système, plusieurs scénarios de panne ont été simulés sur les équipements aéroportuaires :
+
+\begin{itemize}
+    \item Panne réseau d'un scanner BGR à l’embarquement.
+    \item Panne des imprimante ATB ou BTB à Check-in  .
+    \item Dysfonctionnement d’une passerelle d’embarquement (Gate).
+    \item Comportement anormal simulé dans les logs machines.
+\end{itemize}
+
+Chaque scénario a permis de tester :
+\begin{itemize}
+    \item La détection des anomalies par le modèle IA.
+    \item L’envoi automatique des alertes via WhatsApp.
+    \item La visualisation instantanée sur le tableau de bord.
+\end{itemize}
+
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.8\textwidth]{img/annexes/code3.png}
+    \caption{Exemple de scénario de test simulé sur le tableau de bord AeroGuard}
+    \label{fig:casTest}
+\end{figure}
+
+\section{Performance du modèle}
+
+La performance du modèle d’intelligence artificielle a été évaluée à l’aide des métriques classiques de classification d’anomalies :
+
+\begin{table}[h!]
+\centering
+\begin{tabular}{l c c c}
+\hline
+\textbf{Métrique} & \textbf{Valeur} \\
+\hline
+Précision & 92\% \\
+Rappel & 89\% \\
+F1-score & 90.5\% \\
+\hline
+\end{tabular}
+\caption{Performance du modèle de détection d’anomalies}
+\label{tab:performanceModel}
+\end{table}
+
+Ces résultats montrent que le système est capable de détecter efficacement les incidents tout en limitant les faux positifs.
+
+\section{Temps de réponse du système d’alerte}
+
+Le temps moyen de déclenchement et de réception des alertes via l’API WhatsApp a été mesuré sur plusieurs scénarios :
+
+\begin{itemize}
+    \item Détection et traitement de l’anomalie : $\approx$ 1.2 secondes
+    \item Envoi de l’alerte WhatsApp : $\approx$ 2.5 secondes
+    \item Temps total moyen de réaction : $\approx$ 3.7 secondes
+\end{itemize}
+
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.7\textwidth]{img/chap5/alerteTempsReel.png}
+    \caption{Temps de réponse du système d’alerte AeroGuard pour différents scénarios}
+    \label{fig:alerteTempsReel}
+\end{figure}
+
+\section{Discussion des résultats}
+
+Les tests montrent que le système :
+
+\begin{itemize}
+    \item Permet une détection rapide et fiable des anomalies sur les équipements critiques.
+    \item Assure une transmission immédiate des alertes aux équipes techniques.
+    \item Offre une visualisation claire et intuitive pour le suivi et l’analyse des incidents.
+    \item Réduit significativement le temps de réaction par rapport aux méthodes de maintenance traditionnelles.
+\end{itemize}
+
+Des améliorations futures peuvent inclure :
+\begin{itemize}
+    \item L’extension de la supervision à d’autres types d’équipements aéroportuaires.
+    \item L’intégration avec des systèmes de maintenance existants pour automatiser les interventions.
+    \item L’optimisation des modèles IA pour détecter des anomalies plus complexes ou rares.
+\end{itemize}
